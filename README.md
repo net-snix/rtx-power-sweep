@@ -2,6 +2,9 @@
 
 Small SSH-based benchmark harness for testing local LLM throughput and efficiency across NVIDIA GPU power limits.
 
+> [!WARNING]
+> This repo touches GPU power limits, starts model servers, and assumes a specific remote Linux/NVIDIA/vLLM shape. It is highly recommended to hand this repo to your coding agent and ask it to optimize, adapt, and verify it for your exact hardware and setup before running full sweeps.
+
 It was built for RTX 3090 / RTX Pro 6000 experiments, but the scripts are generic enough for a Linux host with:
 
 - SSH access
