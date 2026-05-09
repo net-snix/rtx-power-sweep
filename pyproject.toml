@@ -1,0 +1,18 @@
+[project]
+name = "rtx-power-sweep"
+version = "0.1.0"
+description = "SSH-based NVIDIA GPU power-limit sweep harness for local LLM inference."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+  { name = "Espen Johan Dahl" }
+]
+
+[project.urls]
+Homepage = "https://github.com/net-snix/rtx-power-sweep"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
